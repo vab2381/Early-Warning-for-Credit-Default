@@ -1,0 +1,13 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.env.*
+!.env.example
+datasets/
+data/
+*.csv
+*.parquet
+*.joblib
+*.pkl
