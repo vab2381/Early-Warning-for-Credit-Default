@@ -1,6 +1,6 @@
-# Early Warning Credit Default Model
+# Early Warning for Credit Default
 
-[Русская версия](README_RU.md) · [Analysis notebook](credit_default_early_warning_EN.ipynb)
+[Русская версия](README_RU.md) · [**Open the notebook**](credit_default_early_warning_EN.ipynb)
 
 ## Business objective
 
@@ -22,6 +22,10 @@ A class-weighted random forest with a **0.05** threshold on its raw scores met a
 | Default rate among approved observations | ≤ 2% | **0.34%** |
 | Share of observed defaults missed by the rule | ≤ 4% | **2.11%** |
 | ROC-AUC | — | **0.9086** |
+
+The notebooks include original saved results. Selected outputs that expose individual records or private environment details are omitted.
+
+![Confusion matrix on the held-out time period](results.png)
 
 ## Data and evaluation design
 
@@ -45,5 +49,3 @@ On the full 2017 calibration period, the selected rule approved **63.30%** of ob
 The notebook retains the original saved outputs. Source datasets are excluded from the repository.
 
 **Tools.** Python, pandas, NumPy, scikit-learn, imbalanced-learn, mlxtend, Optuna, Matplotlib, and seaborn.
-
-Public notebooks contain the calculation code. Summary results are reported above. Saved outputs and attachments are omitted from these copies.
