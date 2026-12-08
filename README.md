@@ -1,6 +1,6 @@
 # Early warning of credit default
 
-[Русская версия](README_RU.md) · [Full Russian notebook](credit_default_early_warning_RU.ipynb) · [English overview](credit_default_early_warning_EN.ipynb)
+[Русская версия](README_RU.md) · [Full Russian notebook](credit_default_early_warning_RU.ipynb) · [English notebook](credit_default_early_warning_EN.ipynb)
 
 ## Business problem
 
